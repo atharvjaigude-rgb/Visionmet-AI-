@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">VISION-AI</string>
+
+    <!-- Navigation & Main HUD -->
+    <string name="cd_settings_button">Open VISION-AI Settings</string>
+    <string name="cd_back_button">Navigate back to live camera</string>
+    <string name="cd_voice_toggle">Toggle voice alerts</string>
+    <string name="cd_test_buzzer">Test Arduino Pin 8 buzzer</string>
+    <string name="cd_camera_preview">Live rear camera obstacle detection feed</string>
+
+    <!-- Camera Permission -->
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_body">VISION-AI uses your rear camera on-device to detect chairs, tables, people, and obstacles in real time.</string>
+    <string name="camera_permission_button">Enable Camera Vision</string>
+    <string name="camera_permission_denied_hint">Camera permission was denied. Enable Camera in system settings or tap below to retry.</string>
+
+    <!-- Status Labels -->
+    <string name="status_path_clear">PATH CLEAR</string>
+    <string name="status_scanning">SCANNING PATH</string>
+    <string name="status_voice_active">Voice On</string>
+    <string name="status_voice_muted">Voice Muted</string>
+    <string name="action_test_buzzer">Test Buzzer</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">VISION-AI Settings</string>
+    <string name="settings_section_language">Voice Alert Language</string>
+    <string name="settings_section_detection">Detection Sensitivity &amp; Distance</string>
+    <string name="settings_section_voice">Voice Timing &amp; Audio</string>
+    <string name="settings_section_arduino">Arduino Uno Buzzer (Pin 8)</string>
+    <string name="settings_section_filters">Obstacle Category Filters</string>
+
+    <string name="sensitivity_low">Low</string>
+    <string name="sensitivity_medium">Medium</string>
+    <string name="sensitivity_high">High</string>
+
+    <string name="arduino_mode_bluetooth">Bluetooth (HC-05/HC-06)</string>
+    <string name="arduino_mode_usb">USB OTG Serial</string>
+    <string name="arduino_scan_devices">Scan Bluetooth</string>
+    <string name="arduino_refresh_usb">Refresh USB Ports</string>
+    <string name="arduino_disconnect">Disconnect</string>
+</resources>

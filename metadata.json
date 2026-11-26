@@ -1,0 +1,6 @@
+{
+  "name": "VISION-AI",
+  "description": "Assistive obstacle detection app for visually impaired users with real-time on-device vision, multilingual voice alerts, and Arduino Uno buzzer integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
