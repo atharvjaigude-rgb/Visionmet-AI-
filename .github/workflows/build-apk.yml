@@ -2,7 +2,6 @@ name: Build VISION-AI APK
 
 on:
   push:
-    branches: [ main, master ]
   workflow_dispatch:
 
 permissions:
@@ -58,7 +57,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete latest-apk --yes || true
+          gh release delete latest-apk --cleanup-tag --yes || true
           gh release create latest-apk VISION-AI.apk \
             --title "VISION-AI Latest APK" \
             --notes "Tap VISION-AI.apk below to download and install directly on Android."
